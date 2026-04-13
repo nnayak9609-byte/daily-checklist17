@@ -1,0 +1,111 @@
+/* General Reset and Layout */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    color: #333;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    text-align: center;
+    color: #1a73e8;
+    margin-top: 0;
+}
+
+/* Status Bar Styling */
+.status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #e8f0fe;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border-left: 5px solid #1a73e8;
+}
+
+#current-info {
+    font-weight: bold;
+    color: #1967d2;
+}
+
+.rota-info {
+    font-size: 0.85rem;
+    color: #5f6368;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Progress Stats */
+#stats {
+    background: #fafafa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+#stats p {
+    margin: 10px 0;
+    font-size: 1.1rem;
+}
+
+#prev-rota-display {
+    border-top: 1px dashed #ccc;
+    padding-top: 10px;
+    margin-top: 10px;
+    font-size: 0.95rem;
+    color: #666;
+}
+
+/* Button Styling */
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-save {
+    background-color: #34a853;
+    color: white;
+}
+
+.btn-save:hover {
+    background-color: #2d8e47;
+}
+
+.btn-reset {
+    background-color: #1a73e8;
+    color: white;
+}
+
+.btn-reset:hover {
+    background-color: #1557b0;
+}
+
+/* Hidden elements */
+[style*="display:none"] {
+    display: none;
+}
